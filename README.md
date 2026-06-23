@@ -1,15 +1,14 @@
 # Keerdm's Zombie Apocalypse Essentials (KZAE)
 
-Port of **Keerdm Zombie Apocalypse Essentials (TACZ) 1.42** from Minecraft 1.18.2 (Forge) to **Minecraft 1.21.1 (NeoForge)**.
+Unofficial port of **[Keerdm Zombie Apocalypse Essentials](https://www.curseforge.com/minecraft/mc-mods/keerdm-zombie-apocalypse-essentials)** to **1.21.1 (NeoForge)**.
 
 This mod is a datapack-as-mod that adds zombie apocalypse content via Lost Cities structure generation and loot tables with guns from TACZ.
 
 ## Requirements
 
-- Minecraft 1.21.1 NeoForge
 - [Lost Cities](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) 1.21-8.3.10+
-- [Immersive Weathering](https://www.curseforge.com/minecraft/mc-mods/immersive-weathering) (1.21.1 port) 1.0.4+
-- [Timeless & Classics Guns Zero (TACZ)](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) 1.1.8+
+- [Immersive Weathering renewed](https://modrinth.com/mod/immersive-weather-renewed) (1.21.1 port) 1.0.4+
+- [[UNOFFICIAL] TaCZ NeoForge Port](https://www.curseforge.com/minecraft/mc-mods/tacz-1-21-1) 1.1.8+
 
 ## Installation
 
