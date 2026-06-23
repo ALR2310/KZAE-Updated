@@ -1,0 +1,25 @@
+modLoader="lowcodefml"
+loaderVersion="[4,)"
+license="Apache License version 2.0"
+
+[[mods]]
+modId="keerdm_zombie_essentials"
+version="1.42"
+displayName="Keerdm's Zombie Apocalypse Essentials"
+description="Enhance your zombie apocolypse modpack"
+authors="keerdm"
+logoFile="icon.png"
+
+[[dependencies.keerdm_zombie_essentials]]
+    modId="lostcities"
+    mandatory=true
+    versionRange="[1.21-8.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.keerdm_zombie_essentials]]
+    modId="immersive_weathering"
+    mandatory=true
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"

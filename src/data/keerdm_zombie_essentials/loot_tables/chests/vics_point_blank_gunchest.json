@@ -1,0 +1,909 @@
+{
+  "pools": [
+    {
+      "name": "keerdm_zombie_essentials:vics_point_blank_gunchest",
+      "rolls": {
+        "min": 2,
+        "max": 8
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:glock17",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 200.00
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:glock18",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 189.05
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m1911a1",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 178.70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:tti_viper",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 168.90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:p30l",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 159.63
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:mk23",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 150.86
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m9",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 142.58
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:deserteagle",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 134.77
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:rhino",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 127.42
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m4a1",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 120.51
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m4a1mod1",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 114.01
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:star15",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 107.91
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m4sopmodii",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 102.19
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m16a1",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 96.83
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:hk416",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 91.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:scarl",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 87.11
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:xm7",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 82.73
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:g36c",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 78.65
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:g36k",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 74.86
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:aug",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 71.36
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:g41",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 68.13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ak47",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 65.18
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ak74",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 62.48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ak12",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 60.03
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:an94",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 57.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:xm29",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 55.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:mp5",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 53.99
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:mp7",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 52.33
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ump45",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 50.80
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:vector",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 49.38
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:p90",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 48.06
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ro635",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 46.83
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:tmp",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 45.67
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m950",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 44.58
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:sl8",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 43.56
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:uar10",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 42.59
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:wa2000",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 41.67
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:xm3",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 40.79
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:c14",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 39.95
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:l96a1",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 39.14
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ballista",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 38.36
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:gm6lynx",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 37.61
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m590",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 36.89
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m870",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 36.19
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:spas12",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 35.51
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m1014",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 34.86
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:aa12",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 34.23
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:aughbar",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 33.62
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:lamg",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 33.04
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:mk48",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 32.48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m249",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 31.95
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:mk14ebr",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 31.44
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:citoricxs",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 30.95
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:hs12",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 30.48
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:smaw",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 30.02
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:javelin",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 29.58
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m32mgl",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 29.15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:m134minigun",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 28.74
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:at4",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ],
+          "weight": 28.34
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:rotten_flesh",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 4,
+                "max": 12
+              }
+            }
+          ],
+          "weight": 12000
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gunpowder",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 10
+              }
+            }
+          ],
+          "weight": 6400
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ],
+          "weight": 4000
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:glowstone_dust",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 5
+              }
+            }
+          ],
+          "weight": 1600
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 4
+              }
+            }
+          ],
+          "weight": 200
+        }
+      ]
+    }
+  ]
+}
